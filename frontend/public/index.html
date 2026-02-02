@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Loja de Avarias</title>
+
+  <link rel="stylesheet" href="./css/main.css" />
+</head>
+
+<!-- ================= MODAL CARRINHO ================= -->
+<div class="cart-modal hidden">
+  <div class="cart-content">
+    <h2>Carrinho</h2>
+
+    <div class="cart-items"></div>
+
+    <div class="cart-total">
+      <strong>Total:</strong>
+      <span id="cartTotal">R$ 0</span>
+    </div>
+
+    <div class="cart-actions">
+      <button class="btn btn-close">Fechar</button>
+      <button class="btn btn-buy" id="btnCheckout">Finalizar compra</button>
+    </div>
+  </div>
+</div>
+
+<body>
+
+<header class="header">
+  <div class="container header__content">
+    <h1 class="logo">Loja Avarias</h1>
+
+    <form class="search">
+      <input type="text" placeholder="Buscar produtos..." />
+    </form>
+
+    <nav class="header__actions">
+      <button class="btn">Entrar</button>
+      <button class="btn btn-cart">Carrinho (0)</button>
+    </nav>
+  </div>
+</header>
+
+<nav class="nav">
+  <ul class="nav__list">
+    <li><a href="#">Computadores</a></li>
+    <li><a href="#">Monitores</a></li>
+    <li><a href="#">Periféricos</a></li>
+    <li><a href="#">Outros</a></li>
+  </ul>
+</nav>
+
+<main class="main container">
+
+<section class="banner">
+  <h2>Produtos com Avaria • Até 50% OFF</h2>
+  <p>Produtos testados e funcionando</p>
+</section>
+
+<aside class="filters">
+  <h3>Filtros</h3>
+</aside>
+
+<section class="products">
+  <h2>Produtos em Destaque</h2>
+  <div class="products__grid"></div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p>© 2026 Loja de Avarias</p>
+  </div>
+</footer>
+
+<script src="./js/main.js"></script>
+</body>
+</html>

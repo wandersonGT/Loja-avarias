@@ -1,0 +1,12 @@
+.btn-comprar {
+  margin-top: auto;
+  padding: 0.7rem;
+  background: var(--cor-destaque);
+  color: black;
+  font-weight: bold;
+  border-radius: var(--raio);
+}
+
+.btn-comprar:hover {
+  opacity: 0.85;
+}

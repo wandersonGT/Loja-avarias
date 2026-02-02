@@ -1,0 +1,17 @@
+:root {
+  --cor-primaria: #0b0f19;
+  --cor-secundaria: #111827;
+  --cor-destaque: #00e5ff;
+
+  --cor-texto: #e5e7eb;
+  --cor-texto-secundario: #9ca3af;
+
+  --cor-sucesso: #16a34a;
+  --cor-alerta: #facc15;
+  --cor-erro: #dc2626;
+
+  --bg-card: #1f2933;
+  --bg-footer: #020617;
+
+  --raio: 6px;
+}

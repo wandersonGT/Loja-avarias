@@ -1,0 +1,20 @@
+.footer {
+  background: var(--bg-footer);
+  margin-top: 3rem;
+  padding: 2rem 1rem;
+}
+
+.footer-container {
+  max-width: 1300px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+}
+
+.footer-copy {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 0.85rem;
+  color: var(--cor-texto-secundario);
+}

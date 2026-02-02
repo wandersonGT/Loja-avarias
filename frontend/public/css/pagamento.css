@@ -1,0 +1,163 @@
+/* =========================
+   RESET
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* =========================
+   BODY
+========================= */
+body {
+  background: #5e35b1;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+/* =========================
+   CONTAINER CHECKOUT
+========================= */
+.checkout-wrapper {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* =========================
+   CARD PADRÃO
+========================= */
+.checkout-card {
+  background: #ffffff;
+  border-radius: 6px;
+  padding: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+/* =========================
+   TITULO DO CARD
+========================= */
+.checkout-card h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  color: #5e35b1;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+/* =========================
+   INPUTS
+========================= */
+.checkout-card label {
+  font-size: 12px;
+  color: #555;
+  margin-bottom: 4px;
+  display: block;
+}
+
+.checkout-card input,
+.checkout-card select {
+  width: 100%;
+  height: 36px;
+  border: 1px solid #5e35b1;
+  border-radius: 4px;
+  padding: 0 10px;
+  margin-bottom: 12px;
+  font-size: 13px;
+}
+
+/* =========================
+   INPUTS EM LINHA
+========================= */
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+/* =========================
+   RADIO / CHECKBOX
+========================= */
+.option-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.option-group input {
+  margin-right: 4px;
+}
+
+/* =========================
+   ENTREGA
+========================= */
+.shipping-option {
+  border: 1px solid #5e35b1;
+  border-radius: 4px;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+/* =========================
+   PAGAMENTO
+========================= */
+.payment-method {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #5e35b1;
+  border-radius: 4px;
+  padding: 10px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* =========================
+   TOTAL
+========================= */
+.checkout-total {
+  margin: 15px 0;
+  font-size: 16px;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* =========================
+   BOTÃO FINALIZAR
+========================= */
+.btn-finalizar {
+  width: 100%;
+  height: 44px;
+  background: #5e35b1;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-finalizar:hover {
+  background: #4527a0;
+}
+
+/* =========================
+   RESPONSIVO
+========================= */
+@media (max-width: 900px) {
+  .checkout-wrapper {
+    grid-template-columns: 1fr;
+  }
+}
